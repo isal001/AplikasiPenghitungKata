@@ -1,2 +1,2 @@
 # AplikasiPenghitungKata
-Latihan 3 - Ahmad Paisal (2310010237)
+Tugas 5 - Ahmad Paisal (2310010237)
